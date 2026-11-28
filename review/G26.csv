@@ -1,0 +1,11 @@
+session_id,decision,reason
+G27-T1-01,accept,PPC-420 fits the fake-receipt motorbike scam and the verbatim quote backs the seven-year max term and fine
+G27-T1-02,accept,CA-11 matches the statutory elements (age of majority and sound mind and not disqualified by law); the answer and keywords and verbatim excerpt are all sound
+G27-T2-01,accept,Checked SHC-138279 directly rather than metadata: para 5 holds Article 159 gives 10 days from service and para 9 dismisses the appeal on 23.04.2019
+G27-T2-02,accept,Checked SHC-114267 para 1 line by line: trial court gave 5 years R.I. plus Rs. 50000 fine (6 months S.I. in default) under s. 23(1)(a) Sindh Arms Act before para 10 acquittal; quote matches verbatim and train.jsonl only asks outcome and PPC-324
+G27-T3-01,reject,Turn 3 puts windscreen damage at Rs. 45000 so PPC-427 (up to two years) applies instead of PPC-426 (three months); depends_on_turns also misses Turn 3
+G27-T3-02,accept,Turn 5 genuinely relies on Turn 1 from four turns back outside the 2-turn window for the free one-month loan scenario and CA-159 supports both early return and the borrower indemnity proviso with a verbatim quote
+G27-T4-01,accept,Turn 5 only refers to 'that section' so it truly depends on Turn 1 four turns back (Turns 2 to 4 give zero clue); PPC-181's amendment note in statutes.jsonl is indeed Oaths Act 1873 (10 of 1873) s. 15 and both the exact quote and 1873 keyword check out
+G27-T4-02,accept,Turn 5 cannot resolve which section was asked without Turn 1 four turns back and PPC-511 lists Act No. II of 1997 s. 10 as the latest amendment with a verbatim quote and 1997 keyword
+G27-T5-01,accept,PPC stops at PPC-511 in the corpus and no judgment mentions section 600 so abstaining is right
+G27-T5-02,accept,CrPC 1898 is missing from statutes.jsonl and none of the SHC judgments that mention s. 154 actually explain how an officer must record an FIR so abstaining is the right call
