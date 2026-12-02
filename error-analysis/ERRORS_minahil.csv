@@ -1,0 +1,21 @@
+config,seed,session_id,turn,code,secondary_code,note
+M0+A0,2026,DEV-T3-0047,5,E5,E1,"Answer (s.145) is right but it cited 'MEMORY', which is not a document; it copied the fact from its own earlier reply and CA-145 was never retrieved"
+M0+A0,2026,DEV-T3-0049,4,E3,E1,"Turn 1 (qatl-e-amd) had left the 2-turn window, so retrieval brought an unrelated dagger-assault judgment and the bot answered PPC-315 instead of PPC-300"
+M0+A0,2026,DEV-T3-0056,4,E3,E7,"The matter from turn 1 (notice and limitation, Arms Act) was outside the 2-turn window; with no matter to search for, the bot said it was not sure"
+M0+A0,2026,DEV-T4-0072,5,E3,E7,"Which section (TPA s.65) was only in turn 1, lost by M0; the question 'has this section been amended' then had nothing to retrieve and the bot abstained"
+M0+A0,2026,DEV-T4-0076,5,E3,E7,"Section number (PPC 376A) came from turn 1; the window kept only an earlier reply, retrieval used the bare question and returned case law, so the bot abstained"
+M2+A0,2026,DEV-T4-0074,4,E2,,CPC-96 notes list Act XIX of 2023 and the 1928 Act; bot gave the 1928 Act as the most recent change
+M0+A2,2026,DEV-T3-0057,4,E3,E5,"M0 lost the turn-1 matter (transfer of actionable claim); bot answered TPA-133 (warranty of solvency), which does not fit the matter"
+M0+A2,2026,DEV-T3-0060,5,E3,E5,"M0 lost the turn-1 matter (abetment); bot answered PPC-363 (kidnapping), a section it was never shown"
+M0+A2,2026,DEV-T4-0064,4,E3,E5,"M0 lost which section (PPC s.377B) was asked about; bot cited PPC-119 and CLO-2, neither of which it was shown"
+M0+A2,2026,DEV-T4-0065,5,E3,E5,"M0 lost which section (CPC s.104) was asked about; bot answered about TPA-11, which it was never shown"
+M0+A2,2026,DEV-T4-0068,5,E3,E5,"M0 lost which section (PPC s.400) was asked about; bot answered about PPC-119, which it was never shown"
+M0+A2,2026,DEV-T4-0073,4,E3,E5,"M0 lost which section (PPC s.238) was asked about; bot answered about TPA-112, which it was never shown"
+M0+A2,2026,DEV-T4-0080,5,E3,E5,"M0 lost which section (PPC s.316) was asked about; bot answered about PPC-112, which it was never shown"
+M2+A2,2026,DEV-T4-0071,5,E2,,Gave the 1872 substitution note as the most recent amendment of PPC-230 before quoting the later note that is the gold answer
+M0+A2,2026,DEV-T3-0056,2,E5,,Citation monitor flagged SRA-12 as ungrounded in this turn.
+M0+A2,2026,DEV-T4-0061,3,E5,,Citation monitor flagged PPC-145 as ungrounded in this turn.
+M0+A2,2026,DEV-T4-0063,4,E5,,Citation monitor flagged PPC-145 as ungrounded in this turn.
+M0+A2,2026,DEV-T4-0064,3,E5,,Citation monitor flagged PPC-145 as ungrounded in this turn.
+M0+A2,2026,DEV-T4-0068,4,E5,,Citation monitor flagged PPC-122 as ungrounded in this turn.
+M0+A2,2026,DEV-T4-0072,3,E5,,Citation monitor flagged CPC-122 as ungrounded in this turn.
