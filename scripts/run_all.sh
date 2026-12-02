@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Run your four versions with the three fixed seeds on the practice (dev) set.
-#   bash scripts/run_all.sh <GROUP> <MEMORY> <ADAPTER> <ADAPTER_PATH> [split] [backend]
+#   bash scripts/run_all.sh <GROUP> <MEMORY> <ADAPTER> <ADAPTER_PATH> [split] [backend] [questions.jsonl]
 #   bash scripts/run_all.sh G07 M2 A1 ./adapters/a1
 set -euo pipefail
 GROUP=${1:?group id, e.g. G07}
@@ -9,8 +9,17 @@ AD=${3:?your training type: A1 or A2}
 AD_PATH=${4:?path or Hugging Face id of your adapter}
 SPLIT=${5:-dev}
 BACKEND=${6:-hf}
+QUESTIONS=${7:-}
+split_args=()
+if [[ "$SPLIT" == test && ! -f "$QUESTIONS" ]]; then
+    echo "For the test split, supply the official questions JSONL as argument 7." >&2
+    exit 2
+fi
+if [[ -n "$QUESTIONS" ]]; then
+    split_args=(--questions "$QUESTIONS")
+fi
 
-run () { python -m harness.evaluate --group "$GROUP" --memory "$1" --adapter "$2" --split "$SPLIT" --all-seeds --backend "$BACKEND" "${@:3}"; }
+run () { python -m harness.evaluate --group "$GROUP" --memory "$1" --adapter "$2" --split "$SPLIT" --all-seeds --backend "$BACKEND" "${split_args[@]}" "${@:3}"; }
 
 run M0   A0                                  # Version 1: baseline
 run "$MEM" A0                                # Version 2: memory only

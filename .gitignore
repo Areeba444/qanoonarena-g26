@@ -11,3 +11,14 @@ data_sft*.jsonl
 report/*.aux
 report/*.log
 report/*.out
+
+# Instructor test input and private trace bundle
+secret_test_questions.jsonl
+*.rclone.conf
+.env
+!submission/
+submission/*
+!submission/G26_traces_dev.jsonl.gz
+!traces/
+traces/*
+!traces/*_dev_*.jsonl
