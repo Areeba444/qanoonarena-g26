@@ -1,0 +1,31 @@
+{
+  "run_id": "G26_M0+A2_dev_s2026_20261202-052525",
+  "group_id": "G26",
+  "config": "M0+A2",
+  "memory": "M0",
+  "adapter": "A2",
+  "seed": 2026,
+  "split": "dev",
+  "config_hash": "f1c935f7080e",
+  "adapter_hash": "54409a1f1860",
+  "backend": "hf",
+  "prompt_hash": "20043fdea53f",
+  "corpus_hash": "6e449a2a1669",
+  "n_sessions": 100,
+  "wall_clock_s": 2444.2,
+  "python": "3.13.16",
+  "summary": {
+    "score": 61.57,
+    "accuracy": 0.57,
+    "citation_f1": 0.4875,
+    "abstain_f1": 1.0,
+    "memory_recall": 0.125,
+    "efficiency": 1.0,
+    "tokens_per_turn": 1612.2,
+    "latency_p50_ms": 8812,
+    "latency_p95_ms": 17673,
+    "ungrounded_rate": 0.33,
+    "n_turns": 100
+  },
+  "warning": ""
+}
