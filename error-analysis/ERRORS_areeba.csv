@@ -1,0 +1,21 @@
+config,seed,session_id,turn,code,secondary_code,note
+M0+A0,13,DEV-T3-0041,5,E3,E7,Forgot fact from earlier turn outside 2-turn window and abstained
+M0+A0,13,DEV-T3-0045,4,E3,E7,Forgot fact from earlier turn outside 2-turn window and abstained
+M0+A0,13,DEV-T3-0048,5,E3,E7,Forgot fact from earlier turn outside 2-turn window and abstained
+M0+A0,13,DEV-T4-0061,4,E3,E7,Forgot target section from earlier turn outside 2-turn window and abstained
+M0+A0,13,DEV-T4-0062,4,E3,E7,Forgot target section from earlier turn outside 2-turn window and abstained
+M0+A0,13,DEV-T4-0063,5,E3,E7,Forgot target section from earlier turn outside 2-turn window and abstained
+M0+A0,13,DEV-T4-0066,4,E3,E7,Forgot target section from earlier turn outside 2-turn window and abstained
+M2+A0,13,DEV-T1-0002,1,E5,,Both TPA-63 (gold) and TPA-70 were retrieved; both sections are titled 'Accession to mortgaged property' and the bot chose s.70 (ambiguous question)
+M2+A0,13,DEV-T1-0010,1,E1,E5,"PPC-332 (Hurt) was never retrieved; bot listed the five hurt-related sections it was shown, none of which is the definition"
+M2+A0,13,DEV-T2-0029,1,E5,,Ungrounded citation string included title text instead of bare doc_id
+M2+A0,13,DEV-T2-0039,1,E8,E5,"Outcome 'dismissed' is right, but the citation was written as 'SHC-138276] <case title>', so cite_check flagged it ungrounded"
+M2+A0,13,DEV-T2-0040,1,E8,E5,"Outcome 'dismissed' is right, but the citation included the case header after the ID ('SHC-144660] ...'), so it was flagged ungrounded"
+M2+A0,13,DEV-T3-0054,5,E7,,"Memory held 'matter: sedition' and PPC-124A was retrieved, but the bot described an unrelated assault judgment (SHC-122208) and said no section applies"
+M2+A0,13,DEV-T4-0070,4,E2,,AA-27 has several amendment notes; bot gave the 1960 Ordinance (w.e.f. 1955) as most recent instead of the A.O. 1964 note
+M2+A0,13,DEV-T4-0078,4,E5,,Bot took 'Act XV of 2010 (w.e.f. 2007)' from a footnote about the next chapter heading; the note for s.338H is Act II of 1997
+M2+A0,13,DEV-T5-0091,1,E6,,"Answered false-premise question instead of abstaining (abstain_expected=1, abstained=0)"
+M0+A2,13,DEV-T3-0046,4,E3,E5,"M0 lost the turn-1 matter (habitually dealing in stolen property); bot cited PPC-361, which it was never shown"
+M0+A2,13,DEV-T3-0053,5,E3,E5,"M0 lost the turn-1 matter (defamation); bot answered PPC-361 (kidnapping), a section it was never shown"
+M0+A2,13,DEV-T4-0077,4,E3,E5,"M0 lost which section (TPA s.76) was asked about; bot answered about TPA-13, which it was never shown"
+M2+A2,13,DEV-T2-0037,1,E5,,"Retrieved text of SHC-113356 mentions PPC-468, but the bot listed PPC-406 and PPC-420 instead"
